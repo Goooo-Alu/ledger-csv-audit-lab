@@ -29,6 +29,7 @@ This original implementation and cards were independently prepared with AI assis
 | Path | Purpose |
 |---|---|
 | `skills/period-rollforward/SKILL.md` | Period movement and roll-forward rules |
+| `skills/account-rollforward/SKILL.md` | Per-account/currency roll-forward rules |
 | `skills/checkpoint-evidence/SKILL.md` | Independently supplied checkpoint evidence and limits |
 | `skills/bridge-continuity/SKILL.md` | Per-key bridge checks at the shared cut |
 | `checker.ts`, `checker.test.ts` | Original dependency-free TypeScript reference checker and 25 synthetic tests |
