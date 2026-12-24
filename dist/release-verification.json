@@ -1,0 +1,27 @@
+{
+    "project":  "Ledger CSV Audit Lab",
+    "scope":  "skills",
+    "license":  "Apache-2.0",
+    "format":  "v5-knowledge-image",
+    "version":  5,
+    "bytes":  15568,
+    "chunks":  8,
+    "byteSha256":  "0f0b2271314392b4b0123cfe7fd379fb7af162f2680d23ff40b10ac7cfd683cf",
+    "stateRoot":  "sha256-0ae730389f640ca6e7d98632fe9057cb9531bddefee191d773830322d75960c7",
+    "commitDigest":  "sha256-afa238c8072ccdc451ef9dfcb6fc4118690546929787c5f513b909e701aba6a4",
+    "builtBy":  "@knolo/box@0.1.4",
+    "verifiedBy":  "@knolo/cli@6.2.13",
+    "mcpServer":  "@knolo/mcp@0.2.6",
+    "mcpQuery":  "rollforward checkpoint bridge",
+    "queryReceiptId":  "qr_b4c3eab4594a4f2c84c21055",
+    "receiptVerify":  {
+                          "ok":  true,
+                          "type":  "openclaw-knolo-query-v1",
+                          "principal":  "box:reader",
+                          "integrity":  "record-and-replay",
+                          "decision":  "allow"
+                      },
+    "citationVersion":  "knolo-verified-answer-v1",
+    "bundleSha256":  "sha256-d62863c4174763ba28522cf67184e22602c77285ebfef4a29d292db525e9ef3e",
+    "nodeReferenceTests":  "25 passed, 0 failed (Node v22.23.2, synthetic tests only)"
+}
